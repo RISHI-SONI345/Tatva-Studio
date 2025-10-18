@@ -246,8 +246,8 @@ export default function ScrollPhone() {
              <Image
                src="/media/showcase/hand-phone-overlay.webp?w=1200"
                alt="Hand holding phone"
-              width={100}
-              height={600}
+              width={600}
+              height={1200}
               priority
               className="object-contain w-full h-full"
               onError={(e) => {
